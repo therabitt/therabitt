@@ -15,7 +15,7 @@ therabitt@github
 🎵 Love jazz and blues 
 ☕ Coffee, rain, and the right playlist 
 🌀 Works whenever the mood decides to show up
-💻 Total commits: 267
+💻 Total commits: 252
 ⭐ Total stars gained: 35
 ```
 <p align="left">
